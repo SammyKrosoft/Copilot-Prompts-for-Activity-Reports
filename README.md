@@ -2,24 +2,46 @@
 
 
 
-<table style="width:100%; border-collapse:collapse; text-align:center;">
+
+### 🧭 Navigate the Copilot Walkthroughs
+
+<table>
   <tr>
-    <td style="padding:12px; border:1px solid #d0d7de; background-color:#dbeafe;">
-      <b>📘 Full Walkthrough</b><br>
-      <sub>👉 You are here</sub>
+    <td align="center" width="33%">
+      <img width="48" alt="Microsoft Copilot"
+        src="https://github.com/user-attachments/assets/0231166d-41cd-4130-8c24-44c12e0a47ce">
+      <br>
+      <strong>📘 Full Walkthrough</strong>
+      <br>
+      <strong>📍 YOU ARE HERE</strong>
+      <br>
+      <sub>Complete step-by-step tutorial</sub>
     </td>
-    <td style="padding:12px; border:1px solid #d0d7de;">
-      <a href="https://github.com/SammyKrosoft/Copilot-Prompts-for-Activity-Reports/blob/main/ReadMe_Simple.md">
-        ⚡ Simplified Walkthrough
+    <td align="center" width="33%">
+      <a href="ReadMe_Simple.md">
+        <img width="48" alt="Microsoft Copilot"
+          src="https://github.com/user-attachments/assets/0231166d-41cd-4130-8c24-44c12e0a47ce">
+        <br>
+        <strong>⚡ Quick Guide</strong>
       </a>
+      <br>
+      <sub>Simplified instructions</sub>
     </td>
-    <td style="padding:12px; border:1px solid #d0d7de;">
-      <a href="https://github.com/SammyKrosoft/Copilot-Prompts-for-Activity-Reports/blob/main/Copilot%20Agent%20in%20Power%20BI%20Report%20GEneration.md">
-        📊 Copilot in Power BI
+    <td align="center" width="33%">
+      <a href="Copilot%20Agent%20in%20Power%20BI%20Report%20GEneration.md">
+        <img width="48" alt="Power BI Copilot"
+          src="https://github.com/user-attachments/assets/979266ca-c866-4a7b-bfb2-b8dfb00f88f2">
+        <br>
+        <strong>📊 Power BI Copilot</strong>
       </a>
+      <br>
+      <sub>Prompts inside Power BI</sub>
     </td>
   </tr>
 </table>
+
+---
+
 
 
 
