@@ -1,14 +1,24 @@
 # Prompts for Copilot agent in Power BI
 
 
-### 🧭 Navigate the Copilot Walkthroughs
-
-| 📘 Full Walkthrough | ⚡ Quick Guide | 📊 Power BI Copilot |
-|:---:|:---:|:---:|
-| [Open Full Guide](README.md) | [Open Quick Guide](ReadMe_Simple.md) | **📍 You are here** |
-| Complete step-by-step tutorial | Simplified instructions | Prompts inside Power BI |
-
----
+<table style="width:100%; border-collapse:collapse; text-align:center;">
+  <tr>
+    <td style="padding:12px; border:1px solid #d0d7de;">
+      <a href="https://github.com/SammyKrosoft/Copilot-Prompts-for-Activity-Reports/blob/main/README.md">
+        📘 Full Walkthrough
+      </a>
+    </td>
+    <td style="padding:12px; border:1px solid #d0d7de;">
+      <a href="https://github.com/SammyKrosoft/Copilot-Prompts-for-Activity-Reports/blob/main/ReadMe_Simple.md">
+        ⚡ Simplified Walkthrough
+      </a>
+    </td>
+    <td style="padding:12px; border:1px solid #d0d7de; background-color:#dbeafe;">
+      <b>📊 Copilot in Power BI</b><br>
+      <sub>👉 You are here</sub>
+    </td>
+  </tr>
+</table>
 
 
 
