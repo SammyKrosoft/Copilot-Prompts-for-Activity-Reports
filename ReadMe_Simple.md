@@ -10,10 +10,9 @@
 | <img src="https://github.com/user-attachments/assets/0231166d-41cd-4130-8c24-44c12e0a47ce" width="32" height="32" alt="Copilot"> | <img src="https://github.com/user-attachments/assets/0231166d-41cd-4130-8c24-44c12e0a47ce" width="32" height="32" alt="Copilot"> | <img src="https://github.com/user-attachments/assets/979266ca-c866-4a7b-bfb2-b8dfb00f88f2" width="32" height="32" alt="Power BI Copilot"> |
 | [Open Full Walkthrough](README.md) | [Open Quick Guide](ReadMe_Simple.md) | [Open Power BI Prompts](Copilot%20Agent%20in%20Power%20BI%20Report%20GEneration.md) |
 | Complete step-by-step tutorial | Simplified instructions | Prompts inside Power BI |
-
+📍 **You are here: Quick Guide**
 ---
 
-📍 **You are here: Quick Guide**
 
 
 > Note: a more verbose  version of this Walk-Through can be found on this link : [More verbose version of this Walk-Through](https://aka.ms/CopilotActivityReporting)
