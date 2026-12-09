@@ -1,4 +1,4 @@
-# You are on aka.ms/CopActRep, a simplified version of aka.ms/CopilotActivityReporting
+# You are on aka.ms/CopActRep (simplified walk-through)
 
 
 ### 🧭 Navigate the Copilot Walkthroughs
