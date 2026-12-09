@@ -1,33 +1,15 @@
 # Prompts for Copilot agent in Power BI
 
-<!-- This is commented out. <img width="10%" height="10%" alt="image" src="https://github.com/user-attachments/assets/6598725b-bbe6-4072-87a5-2f41cb80197d" />
-<img width="10%" height="10%" alt="LOGO_PowerBI" src="https://github.com/user-attachments/assets/e7ce32b1-936e-42be-8ba1-8b11e33f452c" />
-This is commented out. -->
-<table style="width:100%; border-collapse:collapse; border:none;" border="1">
-  <tr>
-    <!-- Image Cell -->
-    <td style="text-align:center; vertical-align:middle; width:30%; border:none;">
-      <span style="font-size:32px; font-weight:bold;"><i>Click here for the Copilot walkthrough to generate Activity Reports<i></span> <br>
-      <a href="#">
-      <img width="30%" height="30%" alt="image" src="https://github.com/user-attachments/assets/0231166d-41cd-4130-8c24-44c12e0a47ce" />
-      </a>
-    </td>
-    <!-- Text Cell -->
-    <td style="text-align:center; vertical-align:middle; width:30%; border:none;">
-      <span style="font-size:32px; font-weight:bold;"><i>Click here for the Simplified Copilot walkthrough<i></span> <br>
-      <a href="https://github.com/SammyKrosoft/Copilot-Prompts-for-Activity-Reports/blob/main/ReadMe_Simple.md">
-      <img width="30%" height="30%" alt="image" src="https://github.com/user-attachments/assets/0231166d-41cd-4130-8c24-44c12e0a47ce" />
-      </a>
-    </td>
-    <!-- Text Cell -->
-    <td style="text-align:center; vertical-align:middle; width:30%; border:none;">
-      <span style="font-size:32px; font-weight:bold;"><i>--> Prompt for Copilot inside Power BI <-- <i></span> <br>
-        <a href="#">
-          <img width="60%" height="60%" alt="Copilot in Power BI Logo 2" src="https://github.com/user-attachments/assets/979266ca-c866-4a7b-bfb2-b8dfb00f88f2">
-        </a>
-    </td>
-  </tr>
-</table>
+
+### 🧭 Navigate the Copilot Walkthroughs
+
+| 📘 Full Walkthrough | ⚡ Quick Guide | 📊 Power BI Copilot |
+|:---:|:---:|:---:|
+| [Open Full Guide](README.md) | [Open Quick Guide](ReadMe_Simple.md) | **📍 You are here** |
+| Complete step-by-step tutorial | Simplified instructions | Prompts inside Power BI |
+
+---
+
 
 
 ## General summary prompt
