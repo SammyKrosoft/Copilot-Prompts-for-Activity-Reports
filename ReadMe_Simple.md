@@ -1,14 +1,24 @@
 # Simplified Copilot Walk-through
 
 
-### 🧭 Navigate the Copilot Walkthroughs
-
-| 📘 Full Walkthrough | ⚡ Quick Guide | 📊 Power BI Copilot |
-|:---:|:---:|:---:|
-| [Open Full Guide](README.md) | **📍 You are here** | [Open Power BI Prompts](Copilot%20Agent%20in%20Power%20BI%20Report%20GEneration.md) |
-| Complete step-by-step tutorial | Simplified instructions | Prompts inside Power BI |
-
----
+<table style="width:100%; border-collapse:collapse; text-align:center;">
+  <tr>
+    <td style="padding:12px; border:1px solid #d0d7de;">
+      <a href="https://github.com/SammyKrosoft/Copilot-Prompts-for-Activity-Reports/blob/main/README.md">
+        📘 Full Walkthrough
+      </a>
+    </td>
+    <td style="padding:12px; border:1px solid #d0d7de; background-color:#dbeafe;">
+      <b>⚡ Simplified Walkthrough</b><br>
+      <sub>👉 You are here</sub>
+    </td>
+    <td style="padding:12px; border:1px solid #d0d7de;">
+      <a href="https://github.com/SammyKrosoft/Copilot-Prompts-for-Activity-Reports/blob/main/Copilot%20Agent%20in%20Power%20BI%20Report%20GEneration.md">
+        📊 Copilot in Power BI
+      </a>
+    </td>
+  </tr>
+</table>
 
 
 > Note: a more verbose  version of this Walk-Through can be found on this link : [More verbose version of this Walk-Through](https://aka.ms/CopilotActivityReporting)
