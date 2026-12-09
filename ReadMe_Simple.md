@@ -13,7 +13,7 @@
 
 ---
 
-
+📍 **You are here: Quick Guide**
 
 
 > Note: a more verbose  version of this Walk-Through can be found on this link : [More verbose version of this Walk-Through](https://aka.ms/CopilotActivityReporting)
