@@ -1,4 +1,4 @@
-# You are on aka.ms/CopActRep (simplified walk-through)
+# Simplified Copilot Walk-through
 
 
 ### 🧭 Navigate the Copilot Walkthroughs
