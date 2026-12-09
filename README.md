@@ -1,4 +1,4 @@
-# Welcome to aka.ms/CopilotActivityReporting
+# Detailed Copilot Walk-through
 
 
 
